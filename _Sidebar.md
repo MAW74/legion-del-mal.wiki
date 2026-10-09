@@ -5,4 +5,4 @@
 [text](About)
 
 ## Contact
-[text](Contact)
+[text](Contacto)
