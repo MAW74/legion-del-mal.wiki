@@ -1,8 +1,8 @@
 # Home
-[text](Home)
+[Ir a Home](Home)
 
 ## About
-[text](About)
+[Ir a About](About)
 
 ## Contact
-[text](Contacto)
+[Ir a Contacto](Contacto)
